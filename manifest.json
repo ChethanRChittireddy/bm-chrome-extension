@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "BM",
+  "name": "BookMark Launcher",
   "short_name": "BM",
   "version": "1.5.22",
   "description": "Keyboard launcher for bookmarks and open tabs. Search bookmarks by name, folder, #tag, or alias.",
@@ -20,11 +20,11 @@
     "scripting",
     "storage"
   ],
-  "action": { "default_title": "Open BM" },
+  "action": { "default_title": "Open BookMark Launcher" },
   "commands": {
     "search-bookmarks": {
       "suggested_key": { "default": "Alt+Shift+B", "mac": "Command+J" },
-      "description": "Toggle BM launcher"
+      "description": "Toggle BookMark Launcher"
     }
   },
   "options_ui": { "page": "options.html", "open_in_tab": true },

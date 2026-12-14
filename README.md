@@ -1,4 +1,4 @@
-# BM (Bookmark Omnibox)
+# BookMark Launcher
 
 Keyboard launcher for bookmarks and open tabs in Chromium-based browsers (Helium, Chrome, Brave, Edge).
 

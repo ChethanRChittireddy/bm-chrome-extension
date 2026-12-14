@@ -63,5 +63,5 @@ document.querySelector("#edit").addEventListener("click", async () => {
   try { await chrome.tabs.create({ url: "chrome://extensions/shortcuts" }); }
   catch { status.textContent = "Open chrome://extensions/shortcuts to edit your shortcuts."; }
 });
-void load().catch(() => { status.textContent = "Couldn’t load BM settings. Reload to try again."; });
+void load().catch(() => { status.textContent = "Couldn’t load BookMark Launcher settings. Reload to try again."; });
 

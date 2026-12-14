@@ -53,7 +53,7 @@ async function openLauncher(tab) {
 }
 
 function showLauncher(tab) {
-  void openLauncher(tab).catch((error) => console.error("Couldn't open BM", error));
+  void openLauncher(tab).catch((error) => console.error("Couldn't open BookMark Launcher", error));
 }
 
 chrome.action.onClicked.addListener(showLauncher);
@@ -122,7 +122,7 @@ async function handleMessage(message, sender) {
     }
     const [bookmark] = await chrome.bookmarks.get(message.id);
     if (!bookmark?.url) throw new Error("That bookmark is no longer available.");
-    if (!origin) throw new Error("The original tab is no longer available. Reopen BM from another tab.");
+    if (!origin) throw new Error("The original tab is no longer available. Reopen BookMark Launcher from another tab.");
     if (message.newTab) {
       await chrome.tabs.create({ url: bookmark.url, windowId: origin.windowId, active: true });
     } else {

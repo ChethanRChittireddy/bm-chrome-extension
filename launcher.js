@@ -19,7 +19,7 @@
           <label class="sr-only" for="bm-query">Search bookmarks</label>
           <input id="bm-query" name="query" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="bm-results" autocomplete="off" spellcheck="false" autofocus>
         </div>
-        <button type="button" class="dismiss" aria-label="Close BM"><kbd>Esc</kbd></button>
+        <button type="button" class="dismiss" aria-label="Close BookMark Launcher"><kbd>Esc</kbd></button>
       </div>
       <section class="results">
         <div id="bm-results" role="listbox" aria-label="Search results"></div>
@@ -35,7 +35,7 @@
         <span class="new-tab"><kbd class="modifier">⌘</kbd><kbd>↵</kbd> New tab</span>
         <button type="button" class="actions-trigger" hidden><kbd class="actions-key">⌘K</kbd> Actions</button>
         <div class="footer-settings">
-          <button type="button" class="settings" aria-label="BM settings">
+          <button type="button" class="settings" aria-label="BookMark Launcher settings">
             <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/><path d="M7 3v4m6 1v4m-4 1v4"/></svg>
           </button>
           <span class="settings-tip" aria-hidden="true">Settings</span>
@@ -634,7 +634,7 @@
     panel.querySelector(".dismiss").addEventListener("click", () => dismiss(true));
     async function openSettings() {
       try { await request({ type: "bm-options" }); dismiss(false); }
-      catch { status.textContent = "Couldn’t open BM settings."; }
+      catch { status.textContent = "Couldn’t open BookMark Launcher settings."; }
     }
     settings.addEventListener("click", openSettings);
     input.addEventListener("input", () => { showFeedback(""); void search(); });
@@ -692,7 +692,7 @@
     sheet.replaceSync(css);
     shadow.adoptedStyleSheets = [sheet];
     const dialog = document.createElement("dialog");
-    dialog.setAttribute("aria-label", "BM launcher");
+    dialog.setAttribute("aria-label", "BookMark Launcher");
     shadow.append(dialog);
     document.documentElement.append(host);
     const lifecycle = new AbortController();
