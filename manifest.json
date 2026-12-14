@@ -1,0 +1,38 @@
+{
+  "manifest_version": 3,
+  "name": "BM",
+  "short_name": "BM",
+  "version": "1.5.22",
+  "description": "Keyboard launcher for bookmarks and open tabs. Search bookmarks by name, folder, #tag, or alias.",
+  "incognito": "split",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "permissions": [
+    "bookmarks",
+    "favicon",
+    "clipboardWrite",
+    "tabs",
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "action": { "default_title": "Open BM" },
+  "commands": {
+    "search-bookmarks": {
+      "suggested_key": { "default": "Alt+Shift+B", "mac": "Command+J" },
+      "description": "Toggle BM launcher"
+    }
+  },
+  "options_ui": { "page": "options.html", "open_in_tab": true },
+  "omnibox": {
+    "keyword": "b"
+  },
+  "background": {
+    "service_worker": "launcher-background.js",
+    "type": "module"
+  }
+}
